@@ -1,0 +1,22 @@
+{
+  "name": "compare-sf-crawls",
+  "version": "1.0.0",
+  "description": "Compare two Screaming Frog crawl CSV exports and generate a Markdown report highlighting status code differences",
+  "main": "compare-sf-crawls.js",
+  "bin": {
+    "compare-sf-crawls": "./compare-sf-crawls.js"
+  },
+  "scripts": {
+    "start": "node compare-sf-crawls.js"
+  },
+  "keywords": [
+    "screaming-frog",
+    "crawl",
+    "seo",
+    "compare",
+    "csv",
+    "migration"
+  ],
+  "author": "",
+  "license": "MIT"
+}
